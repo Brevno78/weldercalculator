@@ -27,7 +27,7 @@ public class MaterialsTest {
         double stainlessEfficiency = stainless.getEfficiency();
 
         Assertions
-                .assertEquals(7900, stainlessDensity,0.01, "Стандартная плотность нержавеющей стали должна быть равна 7900");
+                .assertEquals(7900, stainlessDensity,0.01, "Стандартная плотность  стали должна быть равна 7900");
         Assertions
                 .assertEquals(0.75, stainlessEfficiency, 0.01, "КПД наплавки нержавеющей стали должна быть равна 0.75");
     }
